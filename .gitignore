@@ -1,0 +1,8 @@
+braintumor_env/
+.venv/
+venv/
+Processed_Training/
+__pycache__/
+*.pyc
+*.code-workspace
+.DS_Store
